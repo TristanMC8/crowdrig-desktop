@@ -26,6 +26,14 @@ sha256sum CrowdRig-Desktop-Linux.zip
 
 The answer should match the line for your version below. Capital letters don't matter. If it differs, don't open the file: download it again, and write to hello@crowdrig.com if it still differs.
 
+## 6.6.1
+
+```
+686b0f9036c174c57b28b4ea61012fbdf3d8eb92a2eea95c524439cfcee56567  CrowdRig-Desktop-Windows.zip
+b3ce5f09d28d4372171527ef85917aa86645fe8546cff28394f39386e113af60  CrowdRig-Desktop-macOS.zip
+852bd954b9b47d4dd40f97bc7a3f68dd74dd2126969f91dba027cec06e6dc0b0  CrowdRig-Desktop-Linux.zip
+```
+
 ## 6.6.0
 
 ```
